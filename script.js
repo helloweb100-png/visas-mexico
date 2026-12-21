@@ -4,7 +4,7 @@
    ========================================================================== */
 
 /* Único lugar donde vive el número de WhatsApp (10 dígitos, sin prefijo 52). */
-const WHATSAPP_NUMERO = "7351095505";
+const WHATSAPP_NUMERO = "7351580610";
 
 (function () {
   'use strict';

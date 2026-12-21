@@ -465,6 +465,7 @@ details[open] .faq-a{animation:faqOpen .45s var(--ease)}
 .ic-card b{display:block;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-light);margin-bottom:4px;font-weight:500}
 .ic-card span{display:block;line-height:1.5}
 .ic-card a{text-decoration:none;border-bottom:1px solid rgba(232,211,161,.4)}
+.ic-card a[href^="tel:"]{white-space:nowrap}
 .ic-card a:hover{color:var(--gold-light)}
 .hours{display:grid;gap:2px;margin-bottom:8px}
 .hours li{display:flex;justify-content:space-between;gap:16px;padding:4px 10px;border-radius:8px;margin:0 -10px}
